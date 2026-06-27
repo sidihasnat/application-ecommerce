@@ -1,0 +1,27 @@
+# Flutter
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.iml
+.metadata
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Secrets
+backend/db.py
+
+# OS
+.DS_Store
+Thumbs.db
